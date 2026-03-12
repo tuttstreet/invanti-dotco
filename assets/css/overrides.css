@@ -1,0 +1,15 @@
+.floating-cart,
+.header-burger,
+.header-menu,
+.sqs-announcement-bar-dropzone {
+  display: none !important;
+}
+
+.header-menu-open .header-menu {
+  display: none !important;
+}
+
+.header-nav-list:empty,
+.header-menu-nav-wrapper:empty {
+  display: none;
+}
